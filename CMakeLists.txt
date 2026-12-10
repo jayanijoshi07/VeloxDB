@@ -17,5 +17,12 @@ add_executable(client
     src/protocol.cpp
 )
 
+add_executable(byte_queue_test
+    testing/byte_queue_test.cpp
+    src/byte_queue.cpp
+)
+
+target_include_directories(byte_queue_test PRIVATE include)
+
 target_include_directories(server PRIVATE include)
 target_include_directories(client PRIVATE include)
