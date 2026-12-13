@@ -22,7 +22,12 @@ add_executable(byte_queue_test
     src/byte_queue.cpp
 )
 
-target_include_directories(byte_queue_test PRIVATE include)
+add_executable(ring_buffer_test
+    testing/ring_buffer_test.cpp
+    src/ring_buffer.cpp
+)
 
+target_include_directories(ring_buffer_test PRIVATE include)
+target_include_directories(byte_queue_test PRIVATE include)
 target_include_directories(server PRIVATE include)
 target_include_directories(client PRIVATE include)
